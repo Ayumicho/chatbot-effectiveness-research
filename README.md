@@ -101,4 +101,4 @@ Breda University of Applied Sciences, 2024 · Client: Digiwerkplaats
 
 ## License
 
-The research paper is published under CC BY 4.0. Contact the authors about reuse of the other documents.
+The research paper is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Contact the authors about reuse of the other documents.

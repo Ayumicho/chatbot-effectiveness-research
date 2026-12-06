@@ -1,0 +1,24 @@
+# Raw research data: never commit (participant confidentiality)
+data/
+*.xlsx
+*.xls
+*.csv
+*.sav
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS files
+.DS_Store
+Thumbs.db
