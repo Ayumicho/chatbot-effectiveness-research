@@ -1,0 +1,241 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% --------------------------------------------------------
+% Rho
+% LaTeX Template
+% Version 2.1.1 (01/09/2024)
+%
+% Authors: 
+% Guillermo Jimenez (memo.notess1@gmail.com)
+% Eduardo Gracidas (eduardo.gracidas29@gmail.com)
+% 
+% License:
+% Creative Commons CC BY 4.0
+% --------------------------------------------------------
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[9pt,a4paper,twoside]{rho-class/rho}
+\usepackage[english]{babel}
+
+%% Spanish babel recommendation
+% \usepackage[spanish,es-nodecimaldot,es-noindentfirst]{babel}
+
+\setbool{rho-abstract}{true} % Set false to hide the abstract
+\setbool{corres-info}{true} % Set false to hide the corresponding author section
+
+%----------------------------------------------------------
+% TITLE
+%----------------------------------------------------------
+
+\journalname{Research Paper}
+\title{AI-Driven Solutions in SMEs: How Chatbots Influence Customer Loyalty through Effective Issue Resolution}
+
+%----------------------------------------------------------
+% AUTHORS AND AFFILIATIONS
+%----------------------------------------------------------
+
+\author[1,$\dagger$]{Ayumi Komijn}
+
+%----------------------------------------------------------
+
+%----------------------------------------------------------
+% FOOTER INFORMATION
+%----------------------------------------------------------
+
+\leadauthor{Ayumi Komijn}
+\footinfo{Artificial Intelligence and Data Science}
+\institution{Breda University of Applied Sciences}
+\theday{November 1, 2024} %\today
+
+%----------------------------------------------------------
+% ARTICLE INFORMATION
+%----------------------------------------------------------
+\corres{Corresponding author}
+\email{236730@buas.nl}
+\published{November 1, 2024}
+\license{This document is licensed under Creative Commons CC BY 4.0.}
+%----------------------------------------------------------
+% ABSTRACT
+%----------------------------------------------------------
+
+\begin{abstract}
+   An increasing number of companies are integrating chatbots into their websites to offer round-the-clock support to visitors. Today's customers prefer to spend less time on inquiries and expect to connect with a company anytime and anywhere, regardless of the time, location, or communication channel. This study explores the impact of chatbots on customer loyalty. It identified key themes: Effectiveness and Human Backup, Trust Through Accuracy, Convenience vs. Loyalty, and Brand Connection. Chatbots are valued for quick, routine inquiries but are seen as limited in handling complex or nuanced issues, where customers prefer human assistance. The results suggest a balanced model, integrating chatbot and human support, to enhance customer satisfaction by addressing both efficiency and personalization needs. This hybrid approach is essential to building a loyal customer base, highlighting the potential for chatbots to contribute to customer service while recognizing their boundaries. The implications of these findings are discussed further.
+\end{abstract}
+
+%----------------------------------------------------------
+
+\keywords{Chatbots, Customer Service, Customer Retention, Customer Loyalty, SMEs, Service Quality, Efficiency}
+
+%----------------------------------------------------------
+
+\begin{document}
+	
+    \maketitle
+    \thispagestyle{firststyle}
+    % \tableofcontents
+    \linenumbers
+
+%----------------------------------------------------------
+
+\section{Introduction}
+
+    \rhostart{I}n the past decade, Artificial Intelligence (AI) technologies, in particular chatbots, have been integrated into customer service strategies for businesses of all sizes \citep{inbook}. Small and medium-sized enterprises (SMEs) often lack resources and increasingly use AI-driven solutions to provide efficient and fast customer support. Chatbots, which can immediately interact with customers, handle multiple inquiries and requests simultaneously without requiring a corresponding increase in resources \citep{KUMAR2024102783}. They offer a cost-effective alternative to traditional customer service, allowing SMEs to respond to customer inquiries throughout the day. This shift towards automation is not only motivated by cost saving but is also aimed at improving customer experience, which is a key factor in driving customer loyalty \citep{Katherine2016}. 
+
+Despite the increasing use of chatbots in customer service, there is limited research specifically examining their impact on customer loyalty within the SME context. Larger organizations often have the resources to implement systems that effectively integrate AI with human support; however, SMEs typically must make more strategic decisions regarding the allocation of resources \citep{Julia2024}. Existing studies have predominantly focused on human-led customer support, which has created an academic gap in the literature concerning the effects of chatbot-driven interactions. This study aims to address that gap by exploring how chatbots can foster customer loyalty by meeting the expectations of consumers. Specifically, it seeks to answer the question: How does the chatbot’s ability to resolve issues impact customer loyalty to the business?
+
+
+\section{Theoretical Background}
+
+    \subsection{Customer Loyalty}
+    
+        Customer loyalty, according to the Cambridge dictionary, is defined as a customer’s willingness to continue making use of a business’s service over a long period. Which is essential for long-term success \citep{Daniel1994}. Loyal customers tend to purchase repeatedly, make referrals, interact through various channels, and positively contribute to the brands' reputation \citep{Katherine2016}. Customer commitment refers to a customer's ongoing engagement and dedication to return to the same company and invest in their relationship \citep{Herrmann2007}. For SMEs, where resources are limited, retaining customers through loyalty is often more financially feasible than constantly acquiring new ones \citep{Neneh2018}. In this context, the role of chatbots in customer service becomes crucial, especially regarding their effectiveness in resolving customer issues.
+
+    \subsection{Chatbots}
+
+        Chatbots provide instant contact between customers and companies \citep{LI2023103264}. When chatbots are aimed to create a positive customer experience it has the potential to fulfill important criteria in service quality. Service quality is essential for organizations because it shapes the customer experience, which, in turn, influences satisfaction, trust, and loyalty \citep{Trivedi2019}. These factors often encourage repeat purchases. Key components of service quality include assurance, responsiveness, and empathy \citep{Ghobadian1994}. Assurance involves effectively communicating with customers and solving their problems with professionalism. Responsiveness is about delivering timely assistance, while empathy involves understanding and addressing customers’ needs personally. Information quality is centered on the relevance, accuracy, and value of the information provided by the chatbot at the right moment \citep{RUAN2022103059}. Chatbots that address customer questions and complaints in real time help businesses stay engaged with their customers. 
+
+    \subsection{Chatbots effectiveness}
+        A chatbot's ability to handle and resolve customer inquiries has a direct influence on the customer experience. Customers who encounter quick, effective solutions are more likely to feel satisfied with the service and, as a result, more likely to remain loyal to the business \citep{Rizwan2022}. If customers believe that their inquiries or issues are being prioritized effectively by customer service, they are more likely to remain loyal. Equivalently, if they have a negative or unsatisfactory experience with customer service, they will be less likely to continue to spend and engage with the brand \citep{article}.
+        
+        However, while chatbots excel at resolving simple queries, they often struggle with more complex issues, which can frustrate customers and damage their trust in the company. According to \citet{Kedi2024} SMEs should balance the efficiency of chatbots with the ability to resolve both basic and complex inquiries which is critical to maintaining strong customer relationships.
+
+
+\section{Methodology}
+
+    \subsection{Research Design}
+        This study employs a mixed-methods approach to thoroughly examine how chatbots influence customer loyalty through issue resolution. The study seeks to understand customer satisfaction and loyalty, through integrating quantitative and qualitative research methods. The quantitative data will offer measurable insights into customer perceptions of chatbot performance, while qualitative data will reveal deeper, nuanced experiences with chatbots. This mixed approach allows a more comprehensive understanding of how chatbot interactions impact customer loyalty, providing statistical evidence and detailed customer narratives.
+
+    \subsection{Hypotheses}
+        H0: There is no significant correlation between the effectiveness of a chatbot's problem-solving process (speed, accuracy, and consistency) and customer loyalty. 
+        
+        \noindent HA: There is a significant positive correlation between the effectiveness of a chatbot’s problem-solving process (speed, accuracy, and consistency) and customer loyalty.\\
+        
+        The satisfied customer whose issue is sorted out by the chatbot will be very loyal to the business. In this case, effective problem-solving can create trust between the chatbot and the customer. This means that it should be capable of handling a wide variety of issues and passing them on smoothly to human agents.
+
+    \subsection{Quantitative Research}
+        The quantitative phase of the research involved implementing a structured online survey using the Qualtrics platform. To measure key variables related to chatbot interactions, including clarity of communication, efficiency in issue resolution, overall quality of interaction, and perceived service effectiveness, 5 closed-ended questions, formatted with Likert scales, were employed. Customer loyalty was also measured through questions on repeat use of service, likelihood of referrals, and overall brand attachment. The survey targeted respondents with prior experience interacting with chatbots deployed by SMEs. It was created to be concise, taking approximately 5-10 minutes to complete, and responses were collected anonymously to promote honest and unbiased feedback.\\
+        
+        Advancing to the sampling method, stratified random sampling was employed to ensure a representative sample across key demographics such as age, gender, and industry, to ensure diverse perspectives on chatbot performance. The target sample size was set at 100 participants, sufficient for achieving statistical power while remaining practical within the study's resources.\\ 
+        
+        The data gathered from the Qualtrics survey was analyzed using both descriptive and inferential statistics. Descriptive statistics, such as frequencies, percentages, and mean scores, provided a clear overview of customer perceptions of chatbot performance and loyalty. To further examine the relationships between survey responses, a correlation matrix was constructed, which allowed for a deeper exploration of the interconnections between different questions and response patterns. Additionally, a regression model was employed to assess the statistical significance of these relationships, providing insights into how each factor influenced a customer’s loyalty towards a chatbot’s performance.\\ 
+
+        To test the null hypothesis (H0), an independent-sample t-test was conducted, using Pearson's Correlation, comparing loyalty levels between customers who experienced successful issue resolution and those who did not. If the t-test revealed a p-value below 0.05 (p ¡ 0.05), the null hypothesis would be rejected, indicating that chatbot resolution had a statistically significant impact on customer loyalty.
+        
+    \subsection{Qualitative Research}
+        For the qualitative component, semi-structured interviews were conducted with a purposive sample of participants who had direct experience interacting with SME chatbots. These interviews were designed to delve deeper into customer satisfaction, perceived benefits, and frustrations with chatbot interactions, as well as how these interactions influenced their loyalty to the businesses. Predefined questions guided the conversation while allowing flexibility for participants to elaborate on their experiences. Key areas of focus included the role of chatbots in shaping customer perceptions of the brand and the effect of chatbot issue resolution on loyalty decisions, such as whether to remain with a business or switch to a competitor. A maximum of three interviews were conducted, ensuring a range of experiences was captured. Each interview lasted between 20 and 40 minutes. 
+        
+        The interviews were analyzed using inductive thematic analysis. This method involved several steps. First, open coding was used to review interview transcripts and identify key phrases, patterns, and recurring themes in participants’ responses. Then, these codes were grouped into broader categories through axial coding, which allowed for the identification of resemblance in participants’ experiences.
+        
+        Finally, selective coding was applied to identify core themes that grasped the main narratives regarding chatbot effectiveness and its influence on customer loyalty. This process enabled the identification of critical factors, such as how chatbot performance can either foster or hinder customer loyalty depending on the success of issue resolution.
+
+    \subsection{Methodological Considerations}
+
+        All participants in the qualitative research signed an informed consent form, which assured them confidentiality and anonymity. All quantitative and qualitative participants were informed of their right to withdraw from the study at any time. Data were securely stored and used exclusively for academic purposes, adhering to compliance with GDPR and ethical guidelines for research involving human subjects.
+
+\section{Quantitative Results}
+    The 100 participants completed the survey, exceeding the initial goal. In total, 166 respondents provided their opinions regarding a chatbot's efficiency and the impact on their loyalty. The results were analyzed using a Jupyter Notebook created by \citet{Data-Analysis}. The survey answers were formatted in categorical values. During data cleaning a custom function was used to convert these categorical responses into numerical values. Descriptive statistics were applied to calculate the mean and standard deviation. The responses to chatbot-related questions were summarized, revealing average ratings and spread across questions like problem-solving effectiveness and user satisfaction. These insights point to general trends in customer experience with the chatbot, highlighting areas where users felt satisfied or had concerns.
+            
+    The most significant finding among the five questions is from Question 4: \emph{“How likely are you to switch to a competitor if the chatbot consistently fails to resolve your issues?”} This question received a mean score of 3.6, indicating that, on average, responses fall between \emph{“neither likely nor unlikely”} and \emph{“somewhat likely”}.
+    
+    Figure \ref{fig:figura} provides further clarity with a bar chart illustrating the likelihood of customers switching to a competitor due to unresolved issues with the chatbot. The chart shows that most respondents are inclined toward leaving, with the majority falling into the \emph{"Somewhat likely"} and \emph{"Extremely likely"} categories. Notably, the \emph{"Extremely likely"} category slightly surpasses \emph{"Neither likely nor unlikely"}, underscoring the significant impact of chatbot performance on customer retention.
+
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.9\columnwidth]{figures/Question 4.png}
+                \caption{Bar chart: Likelihood of customers switching based on issue resolution consistency
+                \citep{Question4}}
+                \label{fig:figura}
+            \end{figure}
+
+    The survey findings reveal significant insights into customer perceptions of chatbot experiences and their impact on loyalty, trust, and overall satisfaction. Question 1, \emph{“Would a positive experience with a chatbot make you more likely to Komijnose this company over competitors?”} yielded a mean score of 2.4, which translates to \emph{“Probably yes”}. This suggests that a positive chatbot experience could influence customers to favor the company over its competitors. Similarly, Question 2, \emph{“Does a chatbot’s ability to resolve your issues affect your trust in the company?”} also resulted in a mean score of 2.4, indicating that, on average, respondents felt their trust would somewhat increase if the chatbot effectively resolved their issues. 
+    
+    In Question 3, \emph{“If you had a negative experience with the chatbot, how likely are you to reduce your use of the company’s services?”} the mean response was 3.3, translating to \emph{“Neither likely nor unlikely”}. This response suggests that while a negative chatbot experience may not actively drive customers away, it also may not encourage loyalty. Lastly, in Question 5, \emph{“How likely are you to recommend a business to others based on the experience with its chatbot for customer service?”} the mean score was 2.5. Implying that respondents, on average, were somewhat likely to recommend the business if the chatbot experience was positive.
+
+    \subsection{Correlation matrix}
+        The correlation matrix, as illustrated in Figure \ref{fig:figuro}, provides valuable insights into the relationships between different questions. It reveals that certain questions exhibit moderate correlations. The strongest relationship (66\%) is observed between Q1 (initial impression) and Q5 (overall satisfaction), suggesting that improvements in initial impressions could enhance overall satisfaction. This indicates that these questions may capture related aspects that influence customer loyalty.
+
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.9\columnwidth]{figures/Correlation_Matrix.png}
+                \caption{Correlation Matrix that showcases the correlation between the 5 questions 
+                \citep{CorrelationMatrix}}
+                \label{fig:figuro}
+            \end{figure}
+
+        Additionally, Q1 (initial impression) shows a moderate positive correlation (46\%) with Q2 (helpfulness), implying that favorable initial impressions are associated with perceptions of helpfulness. Furthermore, there is a moderate correlation of 46\% between Q3 (engagement) and Q4 (willingness to return), suggesting that improving engagement could lead to increased repeat usage.
+        
+        Some questions demonstrate weak but significant relationships, indicating minor associations between engagement and overall satisfaction, although these are not as impactful as the stronger correlations.\\
+        
+        Exploring the relationship between Q1 and Q5, a scatterplot with a regression line was created, as shown in Figure \ref{fig:figuri}. Each dot represents a data point showing Q1 against Q5 values, with a fitted regression line that slopes upward. This line with the red-shaded confidence interval, visually demonstrates a positive linear relationship: as values for initial impressions (Q1) increase, so do the values for overall satisfaction (Q5). The addition of jitter helps to separate overlapping data points for clearer visualization. Improvements in initial impressions lead to higher overall satisfaction. It visually reinforces the correlation of 66\% between Q1 and Q5 (Figure \ref{fig:figuro}). 
+
+            \begin{figure}[H]
+                \centering
+                \includegraphics[width=0.9\columnwidth]{figures/Regression plot.png}
+                \caption{Scatter Plot showcasing a linear trend between initial impression and overall satisfaction \citep{ScatterPlot}}
+                \label{fig:figuri}
+            \end{figure}        
+            
+    
+    \subsection{Regression Analysis}
+
+        To analyze overall loyalty based on survey questions, all questions were combined to calculate the mean. The analysis demonstrates a significant, positive correlation between customers’ ratings on individual aspects of the chatbot's performance (such as speed, accuracy, and effectiveness) and their overall loyalty score. Correlation coefficients between each question and the overall loyalty score range from 0.45 to 0.61, indicating moderate to strong relationships. All p-values are below the significance level of 0.05, confirming statistical significance. This suggests that customers who rate the chatbot positively on various dimensions of issue resolution are more likely to exhibit higher overall loyalty. 
+        
+        The Ordinary Least Squares (OLS) regression analysis further reinforces these findings, focusing on the relationship between the individual aspect measured by Q1 as the dependent variable and other aspects (Q2, Q3, Q4, and Q5) as predictors. The regression model accounts for nearly 48\%  of the variance in Q1, with an R-squared value of 0.482. The coefficients suggest that aspects Q2 and Q5 are significantly associated with Q1, with p-values of 0.003 and <0.001, respectively. Q5, in particular, shows a strong positive impact ($\beta = 0.5198$), indicating that the chatbot’s ability to handle issues thoroughly has the greatest influence on customer satisfaction.
+
+\section{Qualitative Results }
+
+    The analysis of the three interview transcripts reveals a range of perspectives on chatbots, focusing on their efficiency, limitations, and impact on customer loyalty. While chatbots are generally valued for their speed and accessibility, the interviews point out significant weaknesses, especially in handling complex or personal inquiries. Participants appreciate chatbots for their ability to resolve routine issues, with one noting they are \emph{“effective for answering routine questions”} \citep{ParticipantA} and another highlighting their usefulness as a faster alternative to reading through FAQ pages, \emph{“I think the chatbot can be used as a search for the frequently asked questions page. So, it can be a bit quicker”} \citep{ParticipantC}. Participant A also states \emph{"It gives you this experience of talking to a human”} \citep{ParticipantA}.
+    
+    However, while chatbots can assist with standard inquiries, their limitations become particularly evident when users encounter more complex issues that require more in-depth responses. Participants A and B express their frustration with chatbots, noting that they often become repetitive when the questions become more complex. Participant B explained, \emph{“…if the chatbot can’t give me the right answers, I will switch to another one...”} \citep{ParticipantB}, highlighting a preference to seek alternatives when chatbots do not meet their needs. Users prefer human agents in situations requiring a more personalized or flexible approach. Participant C remarked, \emph{“…at the earliest possible opportunity, I would rather speak to a human representative...”} \citep{ParticipantC}, explaining a strong preference for human support when dealing with more complex questions.\\
+
+Trust in a chatbot appears to rely majorly on its accuracy, clarity, and ability to responsibly handle personal information. Participant A finds chatbots trustworthy when they handle personal details correctly and offer information that is tailored based on user input. Contrariwise, both Participants B and C expressed doubt when chatbots rely solely on pre-programmed answers. Participant C’s skepticism of chatbots’ reliability stems from their perceived robotic nature, explaining that they do not trust them, \emph{“I think the chatbot is only going to compare your questions or responses to set a set of rules or questions or decisions, where human customer service representative will be able to think out of the normal constraint set and it'd be like more effective”} \citep{ParticipantC}.\\
+
+The availability of 24/7 support enhances loyalty for some, like Participant A, who feels more \emph{“connected to the brand”} when a chatbot is available anytime, \emph{“It sends the message that they want to help me 24/7”} \citep{ParticipantA}. But Participant B expresses that this availability \emph{“does not make up for the need to speak to someone”} \citep{ParticipantB}.
+
+
+\section{Discussion}
+
+    The quantitative results offer valuable insights into customer attitudes towards chatbots, particularly regarding factors influencing loyalty, trust, and satisfaction. Chatbot performance directly affects customer loyalty, as demonstrated by the responses to Q4, \emph{"How likely are you to switch to a competitor if the chatbot consistently fails to resolve your issues?”} the findings indicate that while chatbot issues do not immediately drive customers to leave, unresolved issues do create a potential risk to loyalty. (Figure \ref{fig:figura}) emphasizes this by showing that most respondents lean toward considering alternatives, with a significant proportion falling into the \emph{“Somewhat likely”} and \emph{“Extremely likely”} categories for switching. In contrast, Q1 and Q2 indicate that positive interactions with chatbots can enhance customer loyalty and trust. Q1 shows a mean score of 2.4, suggesting a favorable attitude towards companies that utilize effective chatbots. Q2 further reveals that trust increases when chatbots successfully resolve issues. Contrariwise, Q3 reflects a neutral response, with a mean score of 3.3, indicating that poor chatbot performance may reduce engagement without necessarily leading to a loss of loyalty. Finally, Q5 suggests that users are \emph{"Somewhat likely"} to recommend a company based on positive chatbot experiences, with a mean score of 2.5, hinting at some potential for word-of-mouth referrals.
+
+A correlation matrix (Figure \ref{fig:figuro}) highlights significant relationships, particularly between Q1 and Q5, with a 66\% correlation, implying that a good first experience often leads to higher satisfaction. Q1 also has correlations with Q2 (46\%), suggesting that favorable initial impressions enhance perceptions of chatbot helpfulness, while a moderate correlation between Q3 and Q4 indicates that improved engagement could encourage repeat usage. A scatterplot (Figure \ref{fig:figuri}) between Q1 and Q5, with a regression line, reinforces this positive association, as improvements in initial impressions boost overall satisfaction.\\ 
+
+Furthermore, the statistically significant p-values (all below 0.05) further support that these positive correlations are unlikely due to chance, indicating a reliable relationship between chatbot effectiveness and loyalty, rejecting the H0. The OLS regression analysis reinforces these observations by examining how each aspect contributes to customer perceptions of chatbot effectiveness. The R-squared value of 0.482 indicates that nearly 48\% of the variance in Q1 is explained by other chatbot attributes (Q2, Q3, Q4, and Q5). Among these predictors, Q5 demonstrates the strongest effect, with a high coefficient ($\beta = 0.5198$) and a highly significant p-value (<0.001). Additionally, Q2 significantly contributes to perceptions of effectiveness, highlighting the importance of specific problem-solving capabilities.
+
+    \subsection{Common Found Themes}
+    The thematic analysis of the three interviews reveals four central themes: \emph{Effectiveness} and \emph{Human Backup}, \emph{Trust Through Accuracy}, \emph{Convenience vs. Loyalty}, and \emph{Brand Connection}. Together, these themes highlight the conditions under which chatbots are helpful and the limitations that drive customers to seek human support.\\
+
+\textbf{Effectiveness and Human Backup} emerged as a key theme, with chatbots recognized as effective for handling simple, specific tasks, such as routine inquiries, where quick responses are valued. However, their effectiveness declines as questions become more complex, requiring flexibility and personalized responses. In this context, an ideal support model employs chatbots for managing straightforward issues while ensuring that human agents are accessible for intervention when inquiries go beyond the chatbot’s capabilities. This integration of human backup enhances customer satisfaction by providing a reliable escalation path.\\
+
+\textbf{Trust through accuracy} also plays a crucial role, as trust in chatbots is built through the accuracy and clarity of responses and the chatbot’s ability to recognize its limitations. Customers appreciate chatbots that offer precise answers and refer to a human agent when a situation exceeds the bot’s programmed responses. This balance between automation and timely human intervention reinforces trust, as it assures customers that complex issues will be handled appropriately.\\
+
+The theme of \textbf{convenience vs. loyalty} highlights that while 24/7 chatbot availability is appreciated for its convenience, it does not automatically create customer loyalty. Instead, loyalty is created through a comprehensive service model that includes human backup when needed. Continuous access to chatbots is valuable for immediate assistance, but long-term loyalty is influenced more by the company’s responsiveness and commitment to addressing issues effectively.\\
+
+Finally, \textbf{brand connection} shows that chatbot availability can enhance brand perception by demonstrating a company’s commitment to accessible customer support, which is particularly valued in larger organizations where higher levels of service are often expected. However, loyalty is driven more by a brand’s ability to balance automated assistance with accessible human support, encouraging a sense of reliability and focused customer care. This approach promotes a sense of reliability and attentive customer care, showing customers that the company is dedicated to meeting their needs.
+
+\section{Limitations}
+
+    The limitations of this study are twofold. First, with a sample size of 166 survey participants and only three interviewees, the findings may lack generalizability and might not fully represent the population, introducing potential sampling bias. This limitation restricts the ability to draw concrete conclusions applicable across diverse customer bases. Second, the study focused solely on chatbot implementation within SMEs, which limits the applicability of the insights where customer expectations and interactions with chatbots may vary significantly. Further studies should aim to include a larger and more diverse sample size to enhance the generalizability. Expanding qualitative research by conducting more extensive interviews can uncover deeper insights into customer attitudes and preferences. Lastly, further research could explore the effectiveness of hybrid models that combine chatbot and human interactions. By addressing these areas, future research can build on the current study's findings and contribute to a more comprehensive understanding of how chatbots can enhance customer loyalty and satisfaction.
+
+\section{Conclusion }
+
+    The combined quantitative and qualitative analyses provide valuable insights into the role of chatbots in customer loyalty and satisfaction. Chatbots are effective in addressing routine customer service needs; however, their limitations in handling complex situations often lead to customer dissatisfaction and decreased loyalty. 
+The quantitative findings show that initial impressions and the perceived helpfulness of chatbots significantly influence customer loyalty. For example, Question 4, which has a mean score of 3.6, indicates that if a chatbot fails to resolve issues, customers are more likely to consider switching to competitors. Additionally, correlations between initial impressions and overall satisfaction (Questions 1 and 5) suggest that improving the very first interaction with chatbots could significantly impact customer retention.
+The qualitative insights reflect these views.\\
+
+Participants appreciate chatbots for their efficiency and availability, especially for common inquiries. However, the interviews describe a significant gap in customer expectations for personalized, human-like interactions. While Participant A values chatbots for 24/7 availability, others, like Participant C, find that this alone does not substitute for effective problem resolution. Participants consistently express a preference for human support when addressing complex issues, mentioning the limitations of chatbots in adapting to complex situations or delivering personalized responses. This reinforces the need for a balanced service model where chatbots handle simpler tasks and human agents manage more complicated concerns.
+The regression analysis further supports these findings, as helpfulness and overall satisfaction show significant positive associations with customer loyalty. Which suggests that the chatbot's practical value and user satisfaction have a more noteworthy effect on loyalty than other factors, such as engagement and willingness to return. The chatbot’s reliability in accurately responding to inquiries and assisting with personal information also emerged as crucial to building customer trust. The interviews highlight users' frustration with chatbot responses that feel stiff or scripted, which affects their trust.
+While these findings offer essential insights, it is important to recognize the limitations of this study. The sample size of 166 participants may not adequately represent the overall population, adding that three interviews restrict the depth of qualitative insights.\\
+
+The results indicate that businesses should focus on improving chatbot interactions by providing clear and helpful responses that create positive first impressions. Additionally, offering a smooth transition to human support for complex issues could help overcome the current limitations of chatbots and increase user satisfaction. A hybrid model that combines chatbot and human interaction is essential, as it meets customer expectations for efficiency while maintaining the personalization necessary to build trust and loyalty. Although chatbots can serve as a reliable first line of support, their limitations highlight the need for accessible human agents who can handle complex inquiries.\\
+
+By addressing these areas, businesses can better utilize chatbot technology as part of an all-around customer service strategy, ultimately developing a more loyal and satisfied customer base. Future research should aim to include larger sample sizes, explore diverse industries, and gather more qualitative data to enhance the reliability of findings and ensure a more comprehensive understanding of customer interactions with chatbots.
+        
+%----------------------------------------------------------
+% References:  BibTeX
+% ----------------------------- %
+\newpage
+\bibliography{rho.bib}
+\bibliographystyle{apalike}
+
+%----------------------------------------------------------
+
+\end{document}
